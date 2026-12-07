@@ -15,7 +15,7 @@ m = load_model()
 st.title("Multilingual Sentiment Analysis")
 st.caption("English / Roman Urdu / Sindhi")
 
-text = st.text_area("Text likhein", height=120)
+text = st.text_area("ENTER TEXT", height=120)
 
 if st.button("Analyse") and text.strip():
     probs = m.predict_proba([text])[0]
